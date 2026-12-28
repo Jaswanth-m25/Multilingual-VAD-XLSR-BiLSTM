@@ -1,0 +1,91 @@
+# ==============================
+# Python virtual environments
+# ==============================
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# ==============================
+# Audio datasets
+# ==============================
+/data/
+/data_full_split/
+/data_noisy/
+/data_noisy_5db/
+/data_split/
+
+# ==============================
+# Extracted XLS-R features
+# ==============================
+/features/
+/features_full/
+/features_librivad/
+/features_librivad_pilot/
+/features_noisy/
+/features_noisy_5db/
+
+# ==============================
+# Environmental noise datasets
+# ==============================
+/Babble_noise/
+/City_noise/
+/Domestic_noise/
+/Nature_noise/
+/Office_noise/
+/Public_noise/
+/SSN_noise/
+/Street_noise/
+/Transport_noise/
+/noise_pool/
+
+# ==============================
+# Trained model weights
+# ==============================
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Large audio and feature files
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.npy
+*.npz
+
+# ==============================
+# Sensitive information
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
+# IDE and system files
+# ==============================
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Hugging Face cache
+.cache/
+huggingface/

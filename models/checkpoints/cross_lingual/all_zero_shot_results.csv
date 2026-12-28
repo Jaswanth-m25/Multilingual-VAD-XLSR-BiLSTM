@@ -1,0 +1,13 @@
+source,target,status,test_loss,accuracy,precision,recall,f1
+english,french,SUCCESS,0.3604,0.942,0.9532,0.8731,0.9638
+english,german,SUCCESS,0.247,0.9581,0.9532,0.8731,0.9762
+english,spanish,SUCCESS,0.1277,0.959,0.9532,0.8731,0.9753
+french,english,SUCCESS,0.1562,0.9694,0.9179,0.8959,0.98
+french,german,SUCCESS,0.2336,0.9587,0.9179,0.8959,0.9766
+french,spanish,SUCCESS,0.114,0.9653,0.9179,0.8959,0.9792
+german,english,SUCCESS,0.1637,0.9688,0.9745,0.8476,0.9794
+german,french,SUCCESS,0.4218,0.9483,0.9745,0.8476,0.9675
+german,spanish,SUCCESS,0.1206,0.9532,0.9745,0.8476,0.9716
+spanish,english,SUCCESS,0.3284,0.9535,0.9602,0.814,0.9701
+spanish,french,SUCCESS,0.8943,0.9156,0.9602,0.814,0.9486
+spanish,german,SUCCESS,0.3776,0.9564,0.9602,0.814,0.9753
